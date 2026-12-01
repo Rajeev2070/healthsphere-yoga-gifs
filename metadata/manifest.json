@@ -1,0 +1,421 @@
+{
+  "collection": "HealthSphere Yoga Abhyaas - Yoga Asana Animated GIF Collection",
+  "version": "1.0",
+  "entries": [
+    {
+      "asana_id": "YA-BAL-001",
+      "gif_file": "gifs/05_balancing_poses/YA-BAL-001_vrikshasana.gif",
+      "category_folder": "05_balancing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BAL-002",
+      "gif_file": "gifs/05_balancing_poses/YA-BAL-002_virabhadrasana_3.gif",
+      "category_folder": "05_balancing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BAL-003",
+      "gif_file": "gifs/05_balancing_poses/YA-BAL-003_ardha_chandrasana.gif",
+      "category_folder": "05_balancing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BAL-004",
+      "gif_file": "gifs/05_balancing_poses/YA-BAL-004_natarajasana.gif",
+      "category_folder": "05_balancing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BAL-005",
+      "gif_file": null,
+      "category_folder": "05_balancing_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-BAL-006",
+      "gif_file": null,
+      "category_folder": "05_balancing_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-BCK-001",
+      "gif_file": "gifs/04_backbends/YA-BCK-001_bhujangasana.gif",
+      "category_folder": "04_backbends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BCK-002",
+      "gif_file": "gifs/04_backbends/YA-BCK-002_urdhva_mukha_svanasana.gif",
+      "category_folder": "04_backbends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BCK-003",
+      "gif_file": "gifs/04_backbends/YA-BCK-003_salabhasana.gif",
+      "category_folder": "04_backbends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BCK-004",
+      "gif_file": "gifs/04_backbends/YA-BCK-004_dhanurasana.gif",
+      "category_folder": "04_backbends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BCK-005",
+      "gif_file": "gifs/04_backbends/YA-BCK-005_ustrasana.gif",
+      "category_folder": "04_backbends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BCK-006",
+      "gif_file": "gifs/04_backbends/YA-BCK-006_setu_bandhasana.gif",
+      "category_folder": "04_backbends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BCK-007",
+      "gif_file": "gifs/04_backbends/YA-BCK-007_chakrasana.gif",
+      "category_folder": "04_backbends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-BCK-008",
+      "gif_file": "gifs/04_backbends/YA-BCK-008_marjaryasana_bitilasana.gif",
+      "category_folder": "04_backbends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-COR-001",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-001_navasana.gif",
+      "category_folder": "07_core_strengthening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-COR-002",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-002_phalakasana.gif",
+      "category_folder": "07_core_strengthening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-COR-003",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-003_chaturanga_dandasana.gif",
+      "category_folder": "07_core_strengthening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-COR-004",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-004_vasisthasana.gif",
+      "category_folder": "07_core_strengthening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-COR-005",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-005_urdhva_prasarita_padasana.gif",
+      "category_folder": "07_core_strengthening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-FWD-001",
+      "gif_file": "gifs/03_forward_bends/YA-FWD-001_uttanasana.gif",
+      "category_folder": "03_forward_bends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-FWD-002",
+      "gif_file": "gifs/03_forward_bends/YA-FWD-002_ardha_uttanasana.gif",
+      "category_folder": "03_forward_bends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-FWD-003",
+      "gif_file": "gifs/03_forward_bends/YA-FWD-003_parsvottanasana.gif",
+      "category_folder": "03_forward_bends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-FWD-004",
+      "gif_file": "gifs/03_forward_bends/YA-FWD-004_paschimottanasana.gif",
+      "category_folder": "03_forward_bends",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-FWD-005",
+      "gif_file": null,
+      "category_folder": "03_forward_bends",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-FWD-006",
+      "gif_file": null,
+      "category_folder": "03_forward_bends",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-HIP-001",
+      "gif_file": "gifs/06_hip_opening_poses/YA-HIP-001_malasana.gif",
+      "category_folder": "06_hip_opening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-HIP-002",
+      "gif_file": "gifs/06_hip_opening_poses/YA-HIP-002_anjaneyasana.gif",
+      "category_folder": "06_hip_opening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-HIP-003",
+      "gif_file": "gifs/06_hip_opening_poses/YA-HIP-003_hanumanasana.gif",
+      "category_folder": "06_hip_opening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-HIP-004",
+      "gif_file": "gifs/06_hip_opening_poses/YA-HIP-004_skandasana.gif",
+      "category_folder": "06_hip_opening_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-HIP-005",
+      "gif_file": null,
+      "category_folder": "06_hip_opening_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-HIP-006",
+      "gif_file": null,
+      "category_folder": "06_hip_opening_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-HIP-007",
+      "gif_file": null,
+      "category_folder": "06_hip_opening_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-INV-001",
+      "gif_file": "gifs/08_inversions/YA-INV-001_adho_mukha_svanasana.gif",
+      "category_folder": "08_inversions",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-INV-002",
+      "gif_file": "gifs/08_inversions/YA-INV-002_salamba_sarvangasana.gif",
+      "category_folder": "08_inversions",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-INV-003",
+      "gif_file": "gifs/08_inversions/YA-INV-003_halasana.gif",
+      "category_folder": "08_inversions",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-INV-004",
+      "gif_file": "gifs/08_inversions/YA-INV-004_salamba_sirsasana.gif",
+      "category_folder": "08_inversions",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-RST-001",
+      "gif_file": "gifs/09_restorative_poses/YA-RST-001_shavasana.gif",
+      "category_folder": "09_restorative_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-RST-002",
+      "gif_file": "gifs/09_restorative_poses/YA-RST-002_balasana.gif",
+      "category_folder": "09_restorative_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-RST-003",
+      "gif_file": "gifs/09_restorative_poses/YA-RST-003_viparita_karani.gif",
+      "category_folder": "09_restorative_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-RST-004",
+      "gif_file": "gifs/09_restorative_poses/YA-RST-004_apanasana.gif",
+      "category_folder": "09_restorative_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-RST-005",
+      "gif_file": null,
+      "category_folder": "09_restorative_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-RST-006",
+      "gif_file": null,
+      "category_folder": "09_restorative_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-SIT-001",
+      "gif_file": "gifs/02_sitting_poses/YA-SIT-001_dandasana.gif",
+      "category_folder": "02_sitting_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-SIT-002",
+      "gif_file": "gifs/02_sitting_poses/YA-SIT-002_vajrasana.gif",
+      "category_folder": "02_sitting_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-SIT-003",
+      "gif_file": null,
+      "category_folder": "02_sitting_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-SIT-004",
+      "gif_file": null,
+      "category_folder": "02_sitting_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-SIT-005",
+      "gif_file": null,
+      "category_folder": "02_sitting_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-SIT-006",
+      "gif_file": null,
+      "category_folder": "02_sitting_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-SIT-007",
+      "gif_file": null,
+      "category_folder": "02_sitting_poses",
+      "status": "needs_review"
+    },
+    {
+      "asana_id": "YA-STD-001",
+      "gif_file": "gifs/01_standing_poses/YA-STD-001_tadasana.gif",
+      "category_folder": "01_standing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-STD-002",
+      "gif_file": "gifs/01_standing_poses/YA-STD-002_utkatasana.gif",
+      "category_folder": "01_standing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-STD-003",
+      "gif_file": "gifs/01_standing_poses/YA-STD-003_virabhadrasana_1.gif",
+      "category_folder": "01_standing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-STD-004",
+      "gif_file": "gifs/01_standing_poses/YA-STD-004_virabhadrasana_2.gif",
+      "category_folder": "01_standing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-STD-005",
+      "gif_file": "gifs/01_standing_poses/YA-STD-005_trikonasana.gif",
+      "category_folder": "01_standing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-STD-006",
+      "gif_file": "gifs/01_standing_poses/YA-STD-006_utthita_parsvakonasana.gif",
+      "category_folder": "01_standing_poses",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-SUN-001",
+      "gif_file": "gifs/10_surya_namaskar/YA-SUN-001_surya_namaskar_a.gif",
+      "category_folder": "10_surya_namaskar",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-SUN-002",
+      "gif_file": "gifs/10_surya_namaskar/YA-SUN-002_hasta_uttanasana.gif",
+      "category_folder": "10_surya_namaskar",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-SUN-003",
+      "gif_file": "gifs/10_surya_namaskar/YA-SUN-003_ashwa_sanchalanasana.gif",
+      "category_folder": "10_surya_namaskar",
+      "status": "generated"
+    },
+    {
+      "asana_id": "YA-SUN-004",
+      "gif_file": null,
+      "category_folder": "10_surya_namaskar",
+      "status": "needs_review"
+    }
+  ],
+  "id_to_gif": {
+    "YA-BAL-001": "gifs/05_balancing_poses/YA-BAL-001_vrikshasana.gif",
+    "YA-BAL-002": "gifs/05_balancing_poses/YA-BAL-002_virabhadrasana_3.gif",
+    "YA-BAL-003": "gifs/05_balancing_poses/YA-BAL-003_ardha_chandrasana.gif",
+    "YA-BAL-004": "gifs/05_balancing_poses/YA-BAL-004_natarajasana.gif",
+    "YA-BAL-005": null,
+    "YA-BAL-006": null,
+    "YA-BCK-001": "gifs/04_backbends/YA-BCK-001_bhujangasana.gif",
+    "YA-BCK-002": "gifs/04_backbends/YA-BCK-002_urdhva_mukha_svanasana.gif",
+    "YA-BCK-003": "gifs/04_backbends/YA-BCK-003_salabhasana.gif",
+    "YA-BCK-004": "gifs/04_backbends/YA-BCK-004_dhanurasana.gif",
+    "YA-BCK-005": "gifs/04_backbends/YA-BCK-005_ustrasana.gif",
+    "YA-BCK-006": "gifs/04_backbends/YA-BCK-006_setu_bandhasana.gif",
+    "YA-BCK-007": "gifs/04_backbends/YA-BCK-007_chakrasana.gif",
+    "YA-BCK-008": "gifs/04_backbends/YA-BCK-008_marjaryasana_bitilasana.gif",
+    "YA-COR-001": "gifs/07_core_strengthening_poses/YA-COR-001_navasana.gif",
+    "YA-COR-002": "gifs/07_core_strengthening_poses/YA-COR-002_phalakasana.gif",
+    "YA-COR-003": "gifs/07_core_strengthening_poses/YA-COR-003_chaturanga_dandasana.gif",
+    "YA-COR-004": "gifs/07_core_strengthening_poses/YA-COR-004_vasisthasana.gif",
+    "YA-COR-005": "gifs/07_core_strengthening_poses/YA-COR-005_urdhva_prasarita_padasana.gif",
+    "YA-FWD-001": "gifs/03_forward_bends/YA-FWD-001_uttanasana.gif",
+    "YA-FWD-002": "gifs/03_forward_bends/YA-FWD-002_ardha_uttanasana.gif",
+    "YA-FWD-003": "gifs/03_forward_bends/YA-FWD-003_parsvottanasana.gif",
+    "YA-FWD-004": "gifs/03_forward_bends/YA-FWD-004_paschimottanasana.gif",
+    "YA-FWD-005": null,
+    "YA-FWD-006": null,
+    "YA-HIP-001": "gifs/06_hip_opening_poses/YA-HIP-001_malasana.gif",
+    "YA-HIP-002": "gifs/06_hip_opening_poses/YA-HIP-002_anjaneyasana.gif",
+    "YA-HIP-003": "gifs/06_hip_opening_poses/YA-HIP-003_hanumanasana.gif",
+    "YA-HIP-004": "gifs/06_hip_opening_poses/YA-HIP-004_skandasana.gif",
+    "YA-HIP-005": null,
+    "YA-HIP-006": null,
+    "YA-HIP-007": null,
+    "YA-INV-001": "gifs/08_inversions/YA-INV-001_adho_mukha_svanasana.gif",
+    "YA-INV-002": "gifs/08_inversions/YA-INV-002_salamba_sarvangasana.gif",
+    "YA-INV-003": "gifs/08_inversions/YA-INV-003_halasana.gif",
+    "YA-INV-004": "gifs/08_inversions/YA-INV-004_salamba_sirsasana.gif",
+    "YA-RST-001": "gifs/09_restorative_poses/YA-RST-001_shavasana.gif",
+    "YA-RST-002": "gifs/09_restorative_poses/YA-RST-002_balasana.gif",
+    "YA-RST-003": "gifs/09_restorative_poses/YA-RST-003_viparita_karani.gif",
+    "YA-RST-004": "gifs/09_restorative_poses/YA-RST-004_apanasana.gif",
+    "YA-RST-005": null,
+    "YA-RST-006": null,
+    "YA-SIT-001": "gifs/02_sitting_poses/YA-SIT-001_dandasana.gif",
+    "YA-SIT-002": "gifs/02_sitting_poses/YA-SIT-002_vajrasana.gif",
+    "YA-SIT-003": null,
+    "YA-SIT-004": null,
+    "YA-SIT-005": null,
+    "YA-SIT-006": null,
+    "YA-SIT-007": null,
+    "YA-STD-001": "gifs/01_standing_poses/YA-STD-001_tadasana.gif",
+    "YA-STD-002": "gifs/01_standing_poses/YA-STD-002_utkatasana.gif",
+    "YA-STD-003": "gifs/01_standing_poses/YA-STD-003_virabhadrasana_1.gif",
+    "YA-STD-004": "gifs/01_standing_poses/YA-STD-004_virabhadrasana_2.gif",
+    "YA-STD-005": "gifs/01_standing_poses/YA-STD-005_trikonasana.gif",
+    "YA-STD-006": "gifs/01_standing_poses/YA-STD-006_utthita_parsvakonasana.gif",
+    "YA-SUN-001": "gifs/10_surya_namaskar/YA-SUN-001_surya_namaskar_a.gif",
+    "YA-SUN-002": "gifs/10_surya_namaskar/YA-SUN-002_hasta_uttanasana.gif",
+    "YA-SUN-003": "gifs/10_surya_namaskar/YA-SUN-003_ashwa_sanchalanasana.gif",
+    "YA-SUN-004": null
+  }
+}

@@ -1,0 +1,2710 @@
+{
+  "collection": "HealthSphere Yoga Abhyaas - Yoga Asana Animated GIF Collection",
+  "version": "1.0",
+  "generated": "2026-12-01",
+  "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage.",
+  "counts": {
+    "total": 59,
+    "generated": 44,
+    "needs_review": 15
+  },
+  "figure_conventions": "Single consistent illustrated character (same proportions in every file). Side view: figure faces right, near limb = B, far limb = A. Front view: A = screen-left, B = screen-right.",
+  "validation_note": "Validation thresholds: floor penetration tolerance 0.012 body-heights, contact tolerance 0.016, hip flexion -95..170 deg, knee flexion -10..168 deg, elbow flexion -10..155 deg. The model is a planar skeleton, so rotation and depth-axis poses are sent to review rather than drawn.",
+  "asanas": [
+    {
+      "asana_id": "YA-BAL-001",
+      "category_code": "BAL",
+      "category": "Balancing Poses",
+      "category_folder": "05_balancing_poses",
+      "sanskrit_name_iast": "Vṛkṣāsana",
+      "sanskrit_name_devanagari": "वृक्षासन",
+      "sanskrit_name_ascii": "Vrikshasana",
+      "english_name": "Tree Pose",
+      "alternate_names": [],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/05_balancing_poses/YA-BAL-001_vrikshasana.gif",
+      "review_reason": null,
+      "camera_view": "front (frontal)",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Standing",
+        "Foot lifts, hands at heart",
+        "Foot on inner thigh, arms overhead"
+      ],
+      "cautions": "Place the foot on calf or thigh, never directly on the knee.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0119,
+          "median_step": 0.006,
+          "wrap_step": 0.0011,
+          "seamless": true
+        },
+        "file_size_bytes": 220985
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": 0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BAL-002",
+      "category_code": "BAL",
+      "category": "Balancing Poses",
+      "category_folder": "05_balancing_poses",
+      "sanskrit_name_iast": "Vīrabhadrāsana III",
+      "sanskrit_name_devanagari": "वीरभद्रासन ३",
+      "sanskrit_name_ascii": "Virabhadrasana 3",
+      "english_name": "Warrior III",
+      "alternate_names": [],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/05_balancing_poses/YA-BAL-002_virabhadrasana_3.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Arms overhead",
+        "Hinge, back leg lifts",
+        "Body parallel to floor, one-legged"
+      ],
+      "cautions": "Balance or hamstring issues: use a wall or hands on hips.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0188,
+          "median_step": 0.0122,
+          "wrap_step": 0.0017,
+          "seamless": true
+        },
+        "file_size_bytes": 253916
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0026
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BAL-003",
+      "category_code": "BAL",
+      "category": "Balancing Poses",
+      "category_folder": "05_balancing_poses",
+      "sanskrit_name_iast": "Ardha Candrāsana",
+      "sanskrit_name_devanagari": "अर्ध चन्द्रासन",
+      "sanskrit_name_ascii": "Ardha Chandrasana",
+      "english_name": "Half Moon Pose",
+      "alternate_names": [],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/05_balancing_poses/YA-BAL-003_ardha_chandrasana.gif",
+      "review_reason": null,
+      "camera_view": "front (frontal)",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Feet together",
+        "Hinge sideways, leg lifts",
+        "Hand on block, top leg and arm extended"
+      ],
+      "cautions": "Shown with a yoga block under the lower hand.",
+      "props": [
+        "yoga block"
+      ],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0235,
+          "median_step": 0.0092,
+          "wrap_step": 0.003,
+          "seamless": true
+        },
+        "file_size_bytes": 363012
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BAL-004",
+      "category_code": "BAL",
+      "category": "Balancing Poses",
+      "category_folder": "05_balancing_poses",
+      "sanskrit_name_iast": "Naṭarājāsana",
+      "sanskrit_name_devanagari": "नटराजासन",
+      "sanskrit_name_ascii": "Natarajasana",
+      "english_name": "Lord of the Dance Pose",
+      "alternate_names": [
+        "Dancer Pose"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/05_balancing_poses/YA-BAL-004_natarajasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Tadasana",
+        "Foot lifts behind",
+        "Hand holds foot, other arm forward"
+      ],
+      "cautions": "Knee or low-back issues: use a strap or wall.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0128,
+          "median_step": 0.0073,
+          "wrap_step": 0.001,
+          "seamless": true
+        },
+        "file_size_bytes": 254587
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0028
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BAL-005",
+      "category_code": "BAL",
+      "category": "Balancing Poses",
+      "category_folder": "05_balancing_poses",
+      "sanskrit_name_iast": "Garuḍāsana",
+      "sanskrit_name_devanagari": "गरुडासन",
+      "sanskrit_name_ascii": "Garudasana",
+      "english_name": "Eagle Pose",
+      "alternate_names": [],
+      "difficulty": "intermediate",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Wrapped legs and crossed arms are 3D relationships.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BAL-006",
+      "category_code": "BAL",
+      "category": "Balancing Poses",
+      "category_folder": "05_balancing_poses",
+      "sanskrit_name_iast": "Bakāsana",
+      "sanskrit_name_devanagari": "बकासन",
+      "sanskrit_name_ascii": "Bakasana",
+      "english_name": "Crane Pose",
+      "alternate_names": [
+        "Crow Pose"
+      ],
+      "difficulty": "advanced",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Knee-on-upper-arm contact points cannot be validated in the planar model.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BCK-001",
+      "category_code": "BCK",
+      "category": "Backbends",
+      "category_folder": "04_backbends",
+      "sanskrit_name_iast": "Bhujaṅgāsana",
+      "sanskrit_name_devanagari": "भुजङ्गासन",
+      "sanskrit_name_ascii": "Bhujangasana",
+      "english_name": "Cobra Pose",
+      "alternate_names": [
+        "Snake Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/04_backbends/YA-BCK-001_bhujangasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Elbows are bent more than in many references (low cobra).",
+      "movement_phases": [
+        "Prone, hands beside chest",
+        "Chest lifts, legs grounded"
+      ],
+      "cautions": "Pregnancy, recent abdominal surgery or severe back pain: avoid or modify.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0082,
+          "median_step": 0.0055,
+          "wrap_step": 0.0008,
+          "seamless": true
+        },
+        "file_size_bytes": 73810
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BCK-002",
+      "category_code": "BCK",
+      "category": "Backbends",
+      "category_folder": "04_backbends",
+      "sanskrit_name_iast": "Ūrdhva Mukha Śvānāsana",
+      "sanskrit_name_devanagari": "ऊर्ध्व मुख श्वानासन",
+      "sanskrit_name_ascii": "Urdhva Mukha Svanasana",
+      "english_name": "Upward-Facing Dog",
+      "alternate_names": [
+        "Upward Dog"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/04_backbends/YA-BCK-002_urdhva_mukha_svanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Prone",
+        "Cobra",
+        "Arms straight, thighs lifted off floor"
+      ],
+      "cautions": "Wrist or lower-back issues: choose Cobra.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0079,
+          "median_step": 0.003,
+          "wrap_step": 0.0007,
+          "seamless": true
+        },
+        "file_size_bytes": 177636
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BCK-003",
+      "category_code": "BCK",
+      "category": "Backbends",
+      "category_folder": "04_backbends",
+      "sanskrit_name_iast": "Śalabhāsana",
+      "sanskrit_name_devanagari": "शलभासन",
+      "sanskrit_name_ascii": "Salabhasana",
+      "english_name": "Locust Pose",
+      "alternate_names": [
+        "Grasshopper Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/04_backbends/YA-BCK-003_salabhasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Prone, arms beside body",
+        "Chest, arms and legs lifted"
+      ],
+      "cautions": "Avoid with severe back pain or pregnancy.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0138,
+          "median_step": 0.0086,
+          "wrap_step": 0.0011,
+          "seamless": true
+        },
+        "file_size_bytes": 95492
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0017
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BCK-004",
+      "category_code": "BCK",
+      "category": "Backbends",
+      "category_folder": "04_backbends",
+      "sanskrit_name_iast": "Dhanurāsana",
+      "sanskrit_name_devanagari": "धनुरासन",
+      "sanskrit_name_ascii": "Dhanurasana",
+      "english_name": "Bow Pose",
+      "alternate_names": [],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/04_backbends/YA-BCK-004_dhanurasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Passed geometry checks, but the knee bend and arch depth look compact; confirm against an instructor reference.",
+      "movement_phases": [
+        "Prone",
+        "Knees bent, arms reach back",
+        "Hands hold ankles; chest and thighs lifted"
+      ],
+      "cautions": "Avoid with high blood pressure, hernia, or recent abdominal surgery.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0192,
+          "median_step": 0.0082,
+          "wrap_step": 0.0016,
+          "seamless": true
+        },
+        "file_size_bytes": 200386
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": 0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BCK-005",
+      "category_code": "BCK",
+      "category": "Backbends",
+      "category_folder": "04_backbends",
+      "sanskrit_name_iast": "Uṣṭrāsana",
+      "sanskrit_name_devanagari": "उष्ट्रासन",
+      "sanskrit_name_ascii": "Ustrasana",
+      "english_name": "Camel Pose",
+      "alternate_names": [],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/04_backbends/YA-BCK-005_ustrasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Vajrasana",
+        "Kneeling upright",
+        "Hands on hips",
+        "Hands to heels, chest lifted"
+      ],
+      "cautions": "Neck or lower-back problems: keep head neutral, hands on hips.",
+      "props": [],
+      "animation": {
+        "frames": 84,
+        "duration_ms": 6800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0118,
+          "median_step": 0.0059,
+          "wrap_step": 0.0011,
+          "seamless": true
+        },
+        "file_size_bytes": 286651
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [
+          "WARN mid-motion penetration -0.025"
+        ],
+        "worst_floor_clearance": -0.0253
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BCK-006",
+      "category_code": "BCK",
+      "category": "Backbends",
+      "category_folder": "04_backbends",
+      "sanskrit_name_iast": "Setu Bandhāsana",
+      "sanskrit_name_devanagari": "सेतु बन्धासन",
+      "sanskrit_name_ascii": "Setu Bandhasana",
+      "english_name": "Bridge Pose",
+      "alternate_names": [
+        "Setu Bandha Sarvangasana"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/04_backbends/YA-BCK-006_setu_bandhasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Supine, knees bent",
+        "Hips lifted, arms along floor"
+      ],
+      "cautions": "Neck injury: avoid turning the head.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0041,
+          "median_step": 0.0032,
+          "wrap_step": 0.0008,
+          "seamless": true
+        },
+        "file_size_bytes": 97010
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [
+          "WARN mid-motion penetration -0.016",
+          "WARN planted limb stretch mid-motion 0.026"
+        ],
+        "worst_floor_clearance": -0.016
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BCK-007",
+      "category_code": "BCK",
+      "category": "Backbends",
+      "category_folder": "04_backbends",
+      "sanskrit_name_iast": "Cakrāsana",
+      "sanskrit_name_devanagari": "चक्रासन",
+      "sanskrit_name_ascii": "Chakrasana",
+      "english_name": "Wheel Pose",
+      "alternate_names": [
+        "Ūrdhva Dhanurāsana",
+        "Upward Bow Pose"
+      ],
+      "difficulty": "advanced",
+      "status": "generated",
+      "gif_file": "gifs/04_backbends/YA-BCK-007_chakrasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Arm and shoulder angles in the full wheel should be confirmed by a yoga teacher.",
+      "movement_phases": [
+        "Supine, hands by ears",
+        "Bridge on head",
+        "Arms and legs extend, full arch"
+      ],
+      "cautions": "Wrist, shoulder, back or blood-pressure issues: avoid.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0132,
+          "median_step": 0.0034,
+          "wrap_step": 0.0006,
+          "seamless": true
+        },
+        "file_size_bytes": 202282
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [
+          "WARN mid-motion penetration -0.016"
+        ],
+        "worst_floor_clearance": -0.016
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-BCK-008",
+      "category_code": "BCK",
+      "category": "Backbends",
+      "category_folder": "04_backbends",
+      "sanskrit_name_iast": "Mārjāryāsana–Bitilāsana",
+      "sanskrit_name_devanagari": "मार्जारासन–बिटिलासन",
+      "sanskrit_name_ascii": "Marjaryasana-Bitilasana",
+      "english_name": "Cat–Cow Pose",
+      "alternate_names": [
+        "Cat-Cow Stretch"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/04_backbends/YA-BCK-008_marjaryasana_bitilasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Tabletop",
+        "Cow (spine extends)",
+        "Tabletop",
+        "Cat (spine rounds)"
+      ],
+      "cautions": null,
+      "props": [],
+      "animation": {
+        "frames": 84,
+        "duration_ms": 6800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0014,
+          "median_step": 0.0007,
+          "wrap_step": 0.0001,
+          "seamless": true
+        },
+        "file_size_bytes": 225721
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-COR-001",
+      "category_code": "COR",
+      "category": "Core-Strengthening Poses",
+      "category_folder": "07_core_strengthening_poses",
+      "sanskrit_name_iast": "Nāvāsana",
+      "sanskrit_name_devanagari": "नावासन",
+      "sanskrit_name_ascii": "Navasana",
+      "english_name": "Boat Pose",
+      "alternate_names": [
+        "Paripūrṇa Nāvāsana",
+        "Full Boat Pose"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-001_navasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Seated, knees bent",
+        "Lean back, shins parallel to floor",
+        "Legs extended, V-shape"
+      ],
+      "cautions": "Neck or lower-back issues, pregnancy, menstruation: modify or avoid.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0093,
+          "median_step": 0.0043,
+          "wrap_step": 0.001,
+          "seamless": true
+        },
+        "file_size_bytes": 197615
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": 0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-COR-002",
+      "category_code": "COR",
+      "category": "Core-Strengthening Poses",
+      "category_folder": "07_core_strengthening_poses",
+      "sanskrit_name_iast": "Phalakāsana",
+      "sanskrit_name_devanagari": "फलकासन",
+      "sanskrit_name_ascii": "Phalakasana",
+      "english_name": "Plank Pose",
+      "alternate_names": [
+        "Kumbhakasana"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-002_phalakasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Tabletop",
+        "Straight line from head to heels"
+      ],
+      "cautions": "Wrist issues: use forearms.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0061,
+          "median_step": 0.0047,
+          "wrap_step": 0.0006,
+          "seamless": true
+        },
+        "file_size_bytes": 112722
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0002
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-COR-003",
+      "category_code": "COR",
+      "category": "Core-Strengthening Poses",
+      "category_folder": "07_core_strengthening_poses",
+      "sanskrit_name_iast": "Caturaṅga Daṇḍāsana",
+      "sanskrit_name_devanagari": "चतुरङ्ग दण्डासन",
+      "sanskrit_name_ascii": "Chaturanga Dandasana",
+      "english_name": "Four-Limbed Staff Pose",
+      "alternate_names": [
+        "Low Plank"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-003_chaturanga_dandasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Tabletop",
+        "Plank",
+        "Elbows bent about 90°, body hovering"
+      ],
+      "cautions": "Shoulder or wrist issues: lower the knees.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0061,
+          "median_step": 0.0042,
+          "wrap_step": 0.0006,
+          "seamless": true
+        },
+        "file_size_bytes": 208380
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0002
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-COR-004",
+      "category_code": "COR",
+      "category": "Core-Strengthening Poses",
+      "category_folder": "07_core_strengthening_poses",
+      "sanskrit_name_iast": "Vasiṣṭhāsana",
+      "sanskrit_name_devanagari": "वसिष्ठासन",
+      "sanskrit_name_ascii": "Vasisthasana",
+      "english_name": "Side Plank Pose",
+      "alternate_names": [
+        "Side Plank"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-004_vasisthasana.gif",
+      "review_reason": null,
+      "camera_view": "front (frontal)",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Lying on side",
+        "Hips lifted, top arm up"
+      ],
+      "cautions": "Wrist or shoulder issues: lower the bottom knee or forearm.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0163,
+          "median_step": 0.0121,
+          "wrap_step": 0.002,
+          "seamless": true
+        },
+        "file_size_bytes": 154965
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.002
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-COR-005",
+      "category_code": "COR",
+      "category": "Core-Strengthening Poses",
+      "category_folder": "07_core_strengthening_poses",
+      "sanskrit_name_iast": "Ūrdhva Prasārita Pādāsana",
+      "sanskrit_name_devanagari": "ऊर्ध्व प्रसारित पादासन",
+      "sanskrit_name_ascii": "Urdhva Prasarita Padasana",
+      "english_name": "Raised Leg Pose",
+      "alternate_names": [
+        "Upward Extended Feet Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/07_core_strengthening_poses/YA-COR-005_urdhva_prasarita_padasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Supine, legs flat",
+        "Legs raised to vertical"
+      ],
+      "cautions": "Lower-back pain: bend knees or lift one leg at a time.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.018,
+          "median_step": 0.011,
+          "wrap_step": 0.0015,
+          "seamless": true
+        },
+        "file_size_bytes": 59822
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.002
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-FWD-001",
+      "category_code": "FWD",
+      "category": "Forward Bends",
+      "category_folder": "03_forward_bends",
+      "sanskrit_name_iast": "Uttānāsana",
+      "sanskrit_name_devanagari": "उत्तानासन",
+      "sanskrit_name_ascii": "Uttanasana",
+      "english_name": "Standing Forward Bend",
+      "alternate_names": [
+        "Intense Stretch Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/03_forward_bends/YA-FWD-001_uttanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Arms overhead",
+        "Hinge from hips, flat back",
+        "Full fold, hands to floor"
+      ],
+      "cautions": "Lower-back or hamstring injury: bend knees; high blood pressure: rise slowly.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0229,
+          "median_step": 0.0149,
+          "wrap_step": 0.0018,
+          "seamless": true
+        },
+        "file_size_bytes": 187376
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-FWD-002",
+      "category_code": "FWD",
+      "category": "Forward Bends",
+      "category_folder": "03_forward_bends",
+      "sanskrit_name_iast": "Ardha Uttānāsana",
+      "sanskrit_name_devanagari": "अर्ध उत्तानासन",
+      "sanskrit_name_ascii": "Ardha Uttanasana",
+      "english_name": "Standing Half Forward Bend",
+      "alternate_names": [
+        "Half Standing Forward Bend",
+        "Half Lift"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/03_forward_bends/YA-FWD-002_ardha_uttanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Hands-on-thighs variation; the torso is not fully parallel to the floor.",
+      "movement_phases": [
+        "Tadasana",
+        "Full fold",
+        "Half lift, long spine, hands on thighs"
+      ],
+      "cautions": null,
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0228,
+          "median_step": 0.0094,
+          "wrap_step": 0.0008,
+          "seamless": true
+        },
+        "file_size_bytes": 177724
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-FWD-003",
+      "category_code": "FWD",
+      "category": "Forward Bends",
+      "category_folder": "03_forward_bends",
+      "sanskrit_name_iast": "Pārśvottānāsana",
+      "sanskrit_name_devanagari": "पार्श्वोत्तानासन",
+      "sanskrit_name_ascii": "Parsvottanasana",
+      "english_name": "Intense Side Stretch",
+      "alternate_names": [
+        "Pyramid Pose"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/03_forward_bends/YA-FWD-003_parsvottanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Feet together",
+        "Step back",
+        "Square hips, legs straight",
+        "Fold over front leg, hands to floor"
+      ],
+      "cautions": "Hamstring injury: bend front knee slightly or use blocks.",
+      "props": [],
+      "animation": {
+        "frames": 84,
+        "duration_ms": 6800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0239,
+          "median_step": 0.0067,
+          "wrap_step": 0.0009,
+          "seamless": true
+        },
+        "file_size_bytes": 343670
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-FWD-004",
+      "category_code": "FWD",
+      "category": "Forward Bends",
+      "category_folder": "03_forward_bends",
+      "sanskrit_name_iast": "Paścimottānāsana",
+      "sanskrit_name_devanagari": "पश्चिमोत्तानासन",
+      "sanskrit_name_ascii": "Paschimottanasana",
+      "english_name": "Seated Forward Bend",
+      "alternate_names": [
+        "Intense West Stretch"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/03_forward_bends/YA-FWD-004_paschimottanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "In the full fold the torso overlaps the legs in side view; confirm hand-to-foot contact against a reference.",
+      "movement_phases": [
+        "Staff Pose",
+        "Arms overhead, spine long",
+        "Fold forward, hands to feet"
+      ],
+      "cautions": "Disc or sciatic issues: keep spine long, bend knees.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.025,
+          "median_step": 0.0097,
+          "wrap_step": 0.0006,
+          "seamless": true
+        },
+        "file_size_bytes": 141742
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.002
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-FWD-005",
+      "category_code": "FWD",
+      "category": "Forward Bends",
+      "category_folder": "03_forward_bends",
+      "sanskrit_name_iast": "Jānu Śīrṣāsana",
+      "sanskrit_name_devanagari": "जानु शीर्षासन",
+      "sanskrit_name_ascii": "Janu Sirsasana",
+      "english_name": "Head-to-Knee Forward Bend",
+      "alternate_names": [],
+      "difficulty": "beginner",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Bent knee folds out of the picture plane and the torso rotates over the straight leg.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-FWD-006",
+      "category_code": "FWD",
+      "category": "Forward Bends",
+      "category_folder": "03_forward_bends",
+      "sanskrit_name_iast": "Prasārita Pādottānāsana",
+      "sanskrit_name_devanagari": "प्रसारित पादोत्तानासन",
+      "sanskrit_name_ascii": "Prasarita Padottanasana",
+      "english_name": "Wide-Legged Forward Bend",
+      "alternate_names": [],
+      "difficulty": "beginner",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Legs spread in the frontal plane while the fold happens in the sagittal plane, so the torso would need foreshortened 3D drawing.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-HIP-001",
+      "category_code": "HIP",
+      "category": "Hip-Opening Poses",
+      "category_folder": "06_hip_opening_poses",
+      "sanskrit_name_iast": "Mālāsana",
+      "sanskrit_name_devanagari": "मालासन",
+      "sanskrit_name_ascii": "Malasana",
+      "english_name": "Garland Pose",
+      "alternate_names": [
+        "Yogic Squat"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/06_hip_opening_poses/YA-HIP-001_malasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Prayer-hand and elbow placement is approximated in the planar model.",
+      "movement_phases": [
+        "Standing",
+        "Half squat",
+        "Deep squat, hands at heart"
+      ],
+      "cautions": "Knee injury or late pregnancy: support the hips on a block.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.014,
+          "median_step": 0.0095,
+          "wrap_step": 0.0027,
+          "seamless": true
+        },
+        "file_size_bytes": 212884
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-HIP-002",
+      "category_code": "HIP",
+      "category": "Hip-Opening Poses",
+      "category_folder": "06_hip_opening_poses",
+      "sanskrit_name_iast": "Añjaneyāsana",
+      "sanskrit_name_devanagari": "अञ्जनेयासन",
+      "sanskrit_name_ascii": "Anjaneyasana",
+      "english_name": "Low Lunge",
+      "alternate_names": [
+        "Crescent Lunge (knee down)"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/06_hip_opening_poses/YA-HIP-002_anjaneyasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Feet together",
+        "Step back",
+        "Warrior I",
+        "Back knee lowered, arms overhead"
+      ],
+      "cautions": "Pad the back knee.",
+      "props": [],
+      "animation": {
+        "frames": 84,
+        "duration_ms": 6800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0242,
+          "median_step": 0.0085,
+          "wrap_step": 0.0021,
+          "seamless": true
+        },
+        "file_size_bytes": 404395
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-HIP-003",
+      "category_code": "HIP",
+      "category": "Hip-Opening Poses",
+      "category_folder": "06_hip_opening_poses",
+      "sanskrit_name_iast": "Hanumānāsana",
+      "sanskrit_name_devanagari": "हनुमानासन",
+      "sanskrit_name_ascii": "Hanumanasana",
+      "english_name": "Monkey Pose",
+      "alternate_names": [
+        "Front Splits"
+      ],
+      "difficulty": "advanced",
+      "status": "generated",
+      "gif_file": "gifs/06_hip_opening_poses/YA-HIP-003_hanumanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Low lunge",
+        "Front leg straightens",
+        "Full front split"
+      ],
+      "cautions": "Hamstring or groin injury: use blocks under hips; never force.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0068,
+          "median_step": 0.0035,
+          "wrap_step": 0.0008,
+          "seamless": true
+        },
+        "file_size_bytes": 284493
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [
+          "WARN mid-motion penetration -0.013"
+        ],
+        "worst_floor_clearance": -0.0134
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-HIP-004",
+      "category_code": "HIP",
+      "category": "Hip-Opening Poses",
+      "category_folder": "06_hip_opening_poses",
+      "sanskrit_name_iast": "Skandāsana",
+      "sanskrit_name_devanagari": "स्कन्दासन",
+      "sanskrit_name_ascii": "Skandasana",
+      "english_name": "Side Lunge",
+      "alternate_names": [
+        "Skandasana"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/06_hip_opening_poses/YA-HIP-004_skandasana.gif",
+      "review_reason": null,
+      "camera_view": "front (frontal)",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Feet together",
+        "Wide stance",
+        "Weight shifts into bent knee, other leg straight"
+      ],
+      "cautions": "Keep bent knee tracking over the toes.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0161,
+          "median_step": 0.0104,
+          "wrap_step": 0.0027,
+          "seamless": true
+        },
+        "file_size_bytes": 341887
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0043
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-HIP-005",
+      "category_code": "HIP",
+      "category": "Hip-Opening Poses",
+      "category_folder": "06_hip_opening_poses",
+      "sanskrit_name_iast": "Baddha Koṇāsana",
+      "sanskrit_name_devanagari": "बद्ध कोणासन",
+      "sanskrit_name_ascii": "Baddha Konasana",
+      "english_name": "Bound Angle Pose",
+      "alternate_names": [
+        "Cobbler Pose",
+        "Butterfly Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Thighs and shins fold forward in depth. The planar solver produced an anatomically impossible knee angle (about 173 degrees), so it was rejected.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-HIP-006",
+      "category_code": "HIP",
+      "category": "Hip-Opening Poses",
+      "category_folder": "06_hip_opening_poses",
+      "sanskrit_name_iast": "Upaviṣṭha Koṇāsana",
+      "sanskrit_name_devanagari": "उपविष्ट कोणासन",
+      "sanskrit_name_ascii": "Upavistha Konasana",
+      "english_name": "Seated Wide-Angle Pose",
+      "alternate_names": [
+        "Wide-Legged Seated Forward Bend"
+      ],
+      "difficulty": "intermediate",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Wide legs (frontal) with a forward fold (sagittal) need a foreshortened torso that is not available in the planar model.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-HIP-007",
+      "category_code": "HIP",
+      "category": "Hip-Opening Poses",
+      "category_folder": "06_hip_opening_poses",
+      "sanskrit_name_iast": "Eka Pāda Rājakapotāsana",
+      "sanskrit_name_devanagari": "एक पाद राजकपोतासन",
+      "sanskrit_name_ascii": "Eka Pada Rajakapotasana",
+      "english_name": "One-Legged King Pigeon Pose",
+      "alternate_names": [
+        "Pigeon Pose"
+      ],
+      "difficulty": "intermediate",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "The front shin lies across the mat (depth axis) and cannot be shown in a side or front view.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-INV-001",
+      "category_code": "INV",
+      "category": "Inversions",
+      "category_folder": "08_inversions",
+      "sanskrit_name_iast": "Adho Mukha Śvānāsana",
+      "sanskrit_name_devanagari": "अधोमुख श्वानासन",
+      "sanskrit_name_ascii": "Adho Mukha Svanasana",
+      "english_name": "Downward-Facing Dog",
+      "alternate_names": [
+        "Downward Dog"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/08_inversions/YA-INV-001_adho_mukha_svanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Tabletop",
+        "Hips lift, legs and arms straighten"
+      ],
+      "cautions": "Wrist or shoulder issues, late pregnancy, or high eye pressure: modify.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0138,
+          "median_step": 0.0101,
+          "wrap_step": 0.0014,
+          "seamless": true
+        },
+        "file_size_bytes": 111140
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-INV-002",
+      "category_code": "INV",
+      "category": "Inversions",
+      "category_folder": "08_inversions",
+      "sanskrit_name_iast": "Sālamba Sarvāṅgāsana",
+      "sanskrit_name_devanagari": "सालम्ब सर्वाङ्गासन",
+      "sanskrit_name_ascii": "Salamba Sarvangasana",
+      "english_name": "Supported Shoulder Stand",
+      "alternate_names": [
+        "Shoulderstand"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/08_inversions/YA-INV-002_salamba_sarvangasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Torso is tilted about 20 degrees from vertical (supported variation); the classical form is more vertical.",
+      "movement_phases": [
+        "Supine",
+        "Legs raised",
+        "Hips lifted",
+        "Hands support back, legs up"
+      ],
+      "cautions": "Avoid with neck injury, high blood pressure, glaucoma, or menstruation; support shoulders on folded blankets.",
+      "props": [],
+      "animation": {
+        "frames": 84,
+        "duration_ms": 6800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.018,
+          "median_step": 0.008,
+          "wrap_step": 0.0015,
+          "seamless": true
+        },
+        "file_size_bytes": 299866
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [
+          "WARN mid-motion penetration -0.021"
+        ],
+        "worst_floor_clearance": -0.021
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-INV-003",
+      "category_code": "INV",
+      "category": "Inversions",
+      "category_folder": "08_inversions",
+      "sanskrit_name_iast": "Halāsana",
+      "sanskrit_name_devanagari": "हलासन",
+      "sanskrit_name_ascii": "Halasana",
+      "english_name": "Plow Pose",
+      "alternate_names": [],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/08_inversions/YA-INV-003_halasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Torso is tilted about 20 degrees from vertical, matching the supported shoulder stand above.",
+      "movement_phases": [
+        "Shoulder Stand",
+        "Legs lowered over head, toes to floor"
+      ],
+      "cautions": "Avoid with neck injury, high blood pressure, or glaucoma.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0278,
+          "median_step": 0.0151,
+          "wrap_step": 0.0024,
+          "seamless": true
+        },
+        "file_size_bytes": 66967
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0114
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-INV-004",
+      "category_code": "INV",
+      "category": "Inversions",
+      "category_folder": "08_inversions",
+      "sanskrit_name_iast": "Sālamba Śīrṣāsana",
+      "sanskrit_name_devanagari": "सालम्ब शीर्षासन",
+      "sanskrit_name_ascii": "Salamba Sirsasana",
+      "english_name": "Supported Headstand",
+      "alternate_names": [
+        "Headstand"
+      ],
+      "difficulty": "advanced",
+      "status": "generated",
+      "gif_file": "gifs/08_inversions/YA-INV-004_salamba_sirsasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Check forearm and head placement with a qualified teacher before using as a learning reference.",
+      "movement_phases": [
+        "Dolphin Pose",
+        "Legs raised, body vertical"
+      ],
+      "cautions": "Avoid with neck injury, high blood pressure, glaucoma or pregnancy; learn with a qualified teacher.",
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0338,
+          "median_step": 0.0228,
+          "wrap_step": 0.0033,
+          "seamless": true
+        },
+        "file_size_bytes": 107512
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0102
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-RST-001",
+      "category_code": "RST",
+      "category": "Restorative Poses",
+      "category_folder": "09_restorative_poses",
+      "sanskrit_name_iast": "Śavāsana",
+      "sanskrit_name_devanagari": "शवासन",
+      "sanskrit_name_ascii": "Shavasana",
+      "english_name": "Corpse Pose",
+      "alternate_names": [
+        "Final Relaxation"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/09_restorative_poses/YA-RST-001_shavasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Seated",
+        "Reclining",
+        "Lying flat, limbs relaxed"
+      ],
+      "cautions": null,
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0081,
+          "median_step": 0.0048,
+          "wrap_step": 0.0006,
+          "seamless": true
+        },
+        "file_size_bytes": 180961
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [
+          "WARN mid-motion penetration -0.024"
+        ],
+        "worst_floor_clearance": -0.0243
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-RST-002",
+      "category_code": "RST",
+      "category": "Restorative Poses",
+      "category_folder": "09_restorative_poses",
+      "sanskrit_name_iast": "Bālāsana",
+      "sanskrit_name_devanagari": "बालासन",
+      "sanskrit_name_ascii": "Balasana",
+      "english_name": "Child's Pose",
+      "alternate_names": [],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/09_restorative_poses/YA-RST-002_balasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Vajrasana",
+        "Hinge forward",
+        "Torso folded, forehead down, arms forward"
+      ],
+      "cautions": "Knee injury or late pregnancy: widen knees and use a bolster.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0146,
+          "median_step": 0.009,
+          "wrap_step": 0.0015,
+          "seamless": true
+        },
+        "file_size_bytes": 151057
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0023
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-RST-003",
+      "category_code": "RST",
+      "category": "Restorative Poses",
+      "category_folder": "09_restorative_poses",
+      "sanskrit_name_iast": "Viparīta Karaṇī",
+      "sanskrit_name_devanagari": "विपरीत करणी",
+      "sanskrit_name_ascii": "Viparita Karani",
+      "english_name": "Legs-Up Pose (bolster-supported)",
+      "alternate_names": [
+        "Legs-Up-the-Wall Pose (wall not drawn)"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/09_restorative_poses/YA-RST-003_viparita_karani.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Drawn on a bolster without a wall; the wall variant is not illustrated.",
+      "movement_phases": [
+        "Hips on bolster, legs extended",
+        "Legs vertical"
+      ],
+      "cautions": "Glaucoma or severe reflux: consult a professional.",
+      "props": [
+        "bolster"
+      ],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0201,
+          "median_step": 0.0124,
+          "wrap_step": 0.0019,
+          "seamless": true
+        },
+        "file_size_bytes": 60395
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0032
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-RST-004",
+      "category_code": "RST",
+      "category": "Restorative Poses",
+      "category_folder": "09_restorative_poses",
+      "sanskrit_name_iast": "Apānāsana",
+      "sanskrit_name_devanagari": "अपानासन",
+      "sanskrit_name_ascii": "Apanasana",
+      "english_name": "Knees-to-Chest Pose",
+      "alternate_names": [],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/09_restorative_poses/YA-RST-004_apanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Supine",
+        "Feet on floor",
+        "Knees drawn to chest"
+      ],
+      "cautions": null,
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0119,
+          "median_step": 0.004,
+          "wrap_step": 0.0012,
+          "seamless": true
+        },
+        "file_size_bytes": 138961
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [
+          "WARN mid-motion penetration -0.019"
+        ],
+        "worst_floor_clearance": -0.0191
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-RST-005",
+      "category_code": "RST",
+      "category": "Restorative Poses",
+      "category_folder": "09_restorative_poses",
+      "sanskrit_name_iast": "Supta Baddha Koṇāsana",
+      "sanskrit_name_devanagari": "सुप्त बद्ध कोणासन",
+      "sanskrit_name_ascii": "Supta Baddha Konasana",
+      "english_name": "Reclining Bound Angle Pose",
+      "alternate_names": [
+        "Reclining Butterfly Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Legs open in the depth axis while lying down; correct depiction needs a top or foot-end view.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-RST-006",
+      "category_code": "RST",
+      "category": "Restorative Poses",
+      "category_folder": "09_restorative_poses",
+      "sanskrit_name_iast": "Supta Matsyendrāsana",
+      "sanskrit_name_devanagari": "सुप्त मत्स्येन्द्रासन",
+      "sanskrit_name_ascii": "Supta Matsyendrasana",
+      "english_name": "Reclining Spinal Twist",
+      "alternate_names": [
+        "Supine Twist"
+      ],
+      "difficulty": "beginner",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Spinal and hip rotation cannot be shown in a planar model.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SIT-001",
+      "category_code": "SIT",
+      "category": "Sitting Poses",
+      "category_folder": "02_sitting_poses",
+      "sanskrit_name_iast": "Daṇḍāsana",
+      "sanskrit_name_devanagari": "दण्डासन",
+      "sanskrit_name_ascii": "Dandasana",
+      "english_name": "Staff Pose",
+      "alternate_names": [
+        "Four-Limbed Staff (seated) Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/02_sitting_poses/YA-SIT-001_dandasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Seated, rounded spine",
+        "Spine lengthened, arms overhead",
+        "Upright, hands beside hips"
+      ],
+      "cautions": "Tight hamstrings or back pain: sit on a folded blanket.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0144,
+          "median_step": 0.0089,
+          "wrap_step": 0.0018,
+          "seamless": true
+        },
+        "file_size_bytes": 136597
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.002
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SIT-002",
+      "category_code": "SIT",
+      "category": "Sitting Poses",
+      "category_folder": "02_sitting_poses",
+      "sanskrit_name_iast": "Vajrāsana",
+      "sanskrit_name_devanagari": "वज्रासन",
+      "sanskrit_name_ascii": "Vajrasana",
+      "english_name": "Thunderbolt Pose",
+      "alternate_names": [
+        "Diamond Pose",
+        "Kneeling Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/02_sitting_poses/YA-SIT-002_vajrasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Kneeling upright",
+        "Hips lower toward heels",
+        "Seated on heels, hands on thighs"
+      ],
+      "cautions": "Knee injury: place a cushion between calves and thighs or avoid.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.009,
+          "median_step": 0.0065,
+          "wrap_step": 0.0009,
+          "seamless": true
+        },
+        "file_size_bytes": 204296
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [
+          "WARN mid-motion penetration -0.025"
+        ],
+        "worst_floor_clearance": -0.0253
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SIT-003",
+      "category_code": "SIT",
+      "category": "Sitting Poses",
+      "category_folder": "02_sitting_poses",
+      "sanskrit_name_iast": "Padmāsana",
+      "sanskrit_name_devanagari": "पद्मासन",
+      "sanskrit_name_ascii": "Padmasana",
+      "english_name": "Lotus Pose",
+      "alternate_names": [
+        "Padma Asana"
+      ],
+      "difficulty": "advanced",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Interlocked foot placement over opposite thighs needs depth ordering and deep hip external rotation that a planar side or front view cannot show correctly. Needs a 3D rig or illustrator review.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SIT-004",
+      "category_code": "SIT",
+      "category": "Sitting Poses",
+      "category_folder": "02_sitting_poses",
+      "sanskrit_name_iast": "Sukhāsana",
+      "sanskrit_name_devanagari": "सुखासन",
+      "sanskrit_name_ascii": "Sukhasana",
+      "english_name": "Easy Pose",
+      "alternate_names": [
+        "Cross-Legged Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Crossed shins overlap in depth; a planar view would show the legs wrong.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SIT-005",
+      "category_code": "SIT",
+      "category": "Sitting Poses",
+      "category_folder": "02_sitting_poses",
+      "sanskrit_name_iast": "Vīrāsana",
+      "sanskrit_name_devanagari": "वीरासन",
+      "sanskrit_name_ascii": "Virasana",
+      "english_name": "Hero Pose",
+      "alternate_names": [],
+      "difficulty": "intermediate",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Defining feature (feet outside hips, seat between heels) is invisible from the side and the front; it would be indistinguishable from Vajrasana.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SIT-006",
+      "category_code": "SIT",
+      "category": "Sitting Poses",
+      "category_folder": "02_sitting_poses",
+      "sanskrit_name_iast": "Gomukhāsana",
+      "sanskrit_name_devanagari": "गोमुखासन",
+      "sanskrit_name_ascii": "Gomukhasana",
+      "english_name": "Cow Face Pose",
+      "alternate_names": [],
+      "difficulty": "intermediate",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Stacked knees and the behind-the-back arm bind are 3D relationships.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SIT-007",
+      "category_code": "SIT",
+      "category": "Sitting Poses",
+      "category_folder": "02_sitting_poses",
+      "sanskrit_name_iast": "Ardha Matsyendrāsana",
+      "sanskrit_name_devanagari": "अर्ध मत्स्येन्द्रासन",
+      "sanskrit_name_ascii": "Ardha Matsyendrasana",
+      "english_name": "Half Lord of the Fishes Pose",
+      "alternate_names": [
+        "Seated Spinal Twist"
+      ],
+      "difficulty": "intermediate",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Spinal rotation about the vertical axis cannot be shown in a planar model.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-STD-001",
+      "category_code": "STD",
+      "category": "Standing Poses",
+      "category_folder": "01_standing_poses",
+      "sanskrit_name_iast": "Tāḍāsana",
+      "sanskrit_name_devanagari": "ताडासन",
+      "sanskrit_name_ascii": "Tadasana",
+      "english_name": "Mountain Pose",
+      "alternate_names": [
+        "Samasthiti"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/01_standing_poses/YA-STD-001_tadasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Relaxed stance",
+        "Arms raised, spine lengthened",
+        "Tadasana alignment, arms at sides"
+      ],
+      "cautions": null,
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0162,
+          "median_step": 0.0094,
+          "wrap_step": 0.0013,
+          "seamless": true
+        },
+        "file_size_bytes": 157251
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": 0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-STD-002",
+      "category_code": "STD",
+      "category": "Standing Poses",
+      "category_folder": "01_standing_poses",
+      "sanskrit_name_iast": "Utkaṭāsana",
+      "sanskrit_name_devanagari": "उत्कटासन",
+      "sanskrit_name_ascii": "Utkatasana",
+      "english_name": "Chair Pose",
+      "alternate_names": [
+        "Fierce Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/01_standing_poses/YA-STD-002_utkatasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Tadasana",
+        "Arms raised overhead",
+        "Knees bent, hips back, arms overhead"
+      ],
+      "cautions": "Knee or ankle injury: reduce depth.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0139,
+          "median_step": 0.008,
+          "wrap_step": 0.0006,
+          "seamless": true
+        },
+        "file_size_bytes": 184092
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-STD-003",
+      "category_code": "STD",
+      "category": "Standing Poses",
+      "category_folder": "01_standing_poses",
+      "sanskrit_name_iast": "Vīrabhadrāsana I",
+      "sanskrit_name_devanagari": "वीरभद्रासन १",
+      "sanskrit_name_ascii": "Virabhadrasana 1",
+      "english_name": "Warrior I",
+      "alternate_names": [
+        "Warrior Pose I"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/01_standing_poses/YA-STD-003_virabhadrasana_1.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Tadasana",
+        "Back foot steps back, arms rise",
+        "Front knee 90°, back leg straight, arms overhead"
+      ],
+      "cautions": "Knee or shoulder injury: keep knee over ankle; arms may stay wider.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0242,
+          "median_step": 0.0148,
+          "wrap_step": 0.0021,
+          "seamless": true
+        },
+        "file_size_bytes": 267471
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-STD-004",
+      "category_code": "STD",
+      "category": "Standing Poses",
+      "category_folder": "01_standing_poses",
+      "sanskrit_name_iast": "Vīrabhadrāsana II",
+      "sanskrit_name_devanagari": "वीरभद्रासन २",
+      "sanskrit_name_ascii": "Virabhadrasana 2",
+      "english_name": "Warrior II",
+      "alternate_names": [
+        "Warrior Pose II"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/01_standing_poses/YA-STD-004_virabhadrasana_2.gif",
+      "review_reason": null,
+      "camera_view": "front (frontal)",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Feet together",
+        "Wide stance, arms to sides",
+        "Front knee bent over ankle, arms parallel to floor"
+      ],
+      "cautions": "Keep front knee tracking over the ankle.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0161,
+          "median_step": 0.0078,
+          "wrap_step": 0.0027,
+          "seamless": true
+        },
+        "file_size_bytes": 317040
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-STD-005",
+      "category_code": "STD",
+      "category": "Standing Poses",
+      "category_folder": "01_standing_poses",
+      "sanskrit_name_iast": "Trikoṇāsana",
+      "sanskrit_name_devanagari": "त्रिकोणासन",
+      "sanskrit_name_ascii": "Trikonasana",
+      "english_name": "Triangle Pose",
+      "alternate_names": [
+        "Utthita Trikonasana",
+        "Extended Triangle Pose"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/01_standing_poses/YA-STD-005_trikonasana.gif",
+      "review_reason": null,
+      "camera_view": "front (frontal)",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Feet together",
+        "Wide stance, arms to sides",
+        "Lateral bend, lower hand to shin, top arm vertical"
+      ],
+      "cautions": "Low blood pressure or neck issues: keep gaze forward.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.018,
+          "median_step": 0.0128,
+          "wrap_step": 0.0027,
+          "seamless": true
+        },
+        "file_size_bytes": 288273
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.004
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-STD-006",
+      "category_code": "STD",
+      "category": "Standing Poses",
+      "category_folder": "01_standing_poses",
+      "sanskrit_name_iast": "Utthita Pārśvakoṇāsana",
+      "sanskrit_name_devanagari": "उत्थित पार्श्वकोणासन",
+      "sanskrit_name_ascii": "Utthita Parsvakonasana",
+      "english_name": "Extended Side Angle Pose",
+      "alternate_names": [
+        "Side Angle Pose"
+      ],
+      "difficulty": "intermediate",
+      "status": "generated",
+      "gif_file": "gifs/01_standing_poses/YA-STD-006_utthita_parsvakonasana.gif",
+      "review_reason": null,
+      "camera_view": "front (frontal)",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Feet together",
+        "Warrior II",
+        "Lateral bend, hand to floor, top arm in line with back leg"
+      ],
+      "cautions": "Knee or hip injury: rest lower forearm on the thigh.",
+      "props": [],
+      "animation": {
+        "frames": 56,
+        "duration_ms": 4800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.02,
+          "median_step": 0.0159,
+          "wrap_step": 0.0038,
+          "seamless": true
+        },
+        "file_size_bytes": 312805
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SUN-001",
+      "category_code": "SUN",
+      "category": "Surya Namaskar",
+      "category_folder": "10_surya_namaskar",
+      "sanskrit_name_iast": "Sūrya Namaskāra",
+      "sanskrit_name_devanagari": "सूर्य नमस्कार",
+      "sanskrit_name_ascii": "Surya Namaskar A",
+      "english_name": "Sun Salutation (12-position vinyasa variant)",
+      "alternate_names": [
+        "Surya Namaskar A"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/10_surya_namaskar/YA-SUN-001_surya_namaskar_a.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Pranamasana",
+        "Hasta Uttanasana",
+        "Uttanasana",
+        "Ashwa Sanchalanasana",
+        "Phalakasana",
+        "Chaturanga Dandasana",
+        "Urdhva Mukha Svanasana",
+        "Adho Mukha Svanasana",
+        "Ashwa Sanchalanasana (other leg)",
+        "Uttanasana",
+        "Hasta Uttanasana",
+        "Pranamasana"
+      ],
+      "cautions": "Wrist, shoulder, back or blood-pressure issues: modify or skip chaturanga and upward dog.",
+      "props": [],
+      "animation": {
+        "frames": 168,
+        "duration_ms": 12350,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "cycle",
+        "seamless_loop_check": {
+          "max_step": 0.038,
+          "median_step": 0.0081,
+          "wrap_step": 0.0012,
+          "seamless": true
+        },
+        "file_size_bytes": 616967
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0089
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SUN-002",
+      "category_code": "SUN",
+      "category": "Surya Namaskar",
+      "category_folder": "10_surya_namaskar",
+      "sanskrit_name_iast": "Hasta Uttānāsana",
+      "sanskrit_name_devanagari": "हस्त उत्तानासन",
+      "sanskrit_name_ascii": "Hasta Uttanasana",
+      "english_name": "Raised Arms Pose",
+      "alternate_names": [
+        "Urdhva Hastasana",
+        "Upward Salute"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/10_surya_namaskar/YA-SUN-002_hasta_uttanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": null,
+      "movement_phases": [
+        "Pranamasana",
+        "Arms overhead with slight backbend"
+      ],
+      "cautions": null,
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.0126,
+          "median_step": 0.0065,
+          "wrap_step": 0.0012,
+          "seamless": true
+        },
+        "file_size_bytes": 73733
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": 0.0
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SUN-003",
+      "category_code": "SUN",
+      "category": "Surya Namaskar",
+      "category_folder": "10_surya_namaskar",
+      "sanskrit_name_iast": "Aśva Sañcālanāsana",
+      "sanskrit_name_devanagari": "अश्व सञ्चालनासन",
+      "sanskrit_name_ascii": "Ashwa Sanchalanasana",
+      "english_name": "Equestrian Pose",
+      "alternate_names": [
+        "Low Lunge with hands down"
+      ],
+      "difficulty": "beginner",
+      "status": "generated",
+      "gif_file": "gifs/10_surya_namaskar/YA-SUN-003_ashwa_sanchalanasana.gif",
+      "review_reason": null,
+      "camera_view": "side (sagittal) profile",
+      "expert_review_recommended": "Torso lean is approximated so the hands can reach the floor; confirm against a reference.",
+      "movement_phases": [
+        "Forward fold",
+        "One leg steps back, back knee down, chest forward"
+      ],
+      "cautions": null,
+      "props": [],
+      "animation": {
+        "frames": 28,
+        "duration_ms": 2800,
+        "canvas": "480x360",
+        "loop": "infinite",
+        "loop_mode": "ping-pong",
+        "seamless_loop_check": {
+          "max_step": 0.013,
+          "median_step": 0.011,
+          "wrap_step": 0.003,
+          "seamless": true
+        },
+        "file_size_bytes": 117200
+      },
+      "validation": {
+        "passed": true,
+        "checks": [
+          "floor penetration (capsule radii)",
+          "declared floor contacts",
+          "limb reach / constant bone length",
+          "joint ranges (knee, elbow, hip, spine, neck)",
+          "planted-limb slip",
+          "mid-motion floor penetration"
+        ],
+        "warnings": [],
+        "worst_floor_clearance": -0.0039
+      },
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    },
+    {
+      "asana_id": "YA-SUN-004",
+      "category_code": "SUN",
+      "category": "Surya Namaskar",
+      "category_folder": "10_surya_namaskar",
+      "sanskrit_name_iast": "Aṣṭāṅga Namaskāra",
+      "sanskrit_name_devanagari": "अष्टाङ्ग नमस्कार",
+      "sanskrit_name_ascii": "Ashtanga Namaskara",
+      "english_name": "Eight-Limbed Salutation (knees-chest-chin)",
+      "alternate_names": [
+        "Salutation with Eight Parts"
+      ],
+      "difficulty": "intermediate",
+      "status": "needs_review",
+      "gif_file": null,
+      "review_reason": "Elbows fold back against the ribs in this pose; the planar arm model produced an incorrect elbow position, so it is not drawn. The sun salutation uses Chaturanga Dandasana instead.",
+      "camera_view": null,
+      "movement_phases": [],
+      "cautions": null,
+      "illustration_notice": "Stylised illustration generated procedurally by code. Not real human video footage."
+    }
+  ]
+}
